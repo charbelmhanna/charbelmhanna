@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Charbel Mhanna. Websites, platforms and AI that bring in business. Beirut and Montreal.">
+  <rect width="1200" height="340" rx="18" fill="#0a0c10"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#232b38"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="84" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="20" fill="#5eead4">charbelm.com · Beirut · Montreal</text>
+    <text x="64" y="160" font-size="54" font-weight="700" fill="#e8ecf2">Websites, platforms and AI</text>
+    <text x="64" y="222" font-size="54" font-weight="700" fill="#e8ecf2">that bring in business.</text>
+    <text x="64" y="282" font-size="22" fill="#9aa5b5">Charbel Mhanna · AI Engineer III at Zafin · Founder of AutoLebanon</text>
+  </g>
+  <g transform="translate(1010 170)" fill="none" stroke-width="2">
+    <circle r="96" stroke="#232b38"/>
+    <circle r="64" stroke="#5eead4" stroke-opacity="0.55"/>
+    <circle r="32" stroke="#a78bfa" stroke-opacity="0.7"/>
+    <circle r="8" fill="#5eead4" stroke="none"/>
+  </g>
+</svg>
